@@ -29,9 +29,9 @@
     <PackageVersion Include="CodeOfChaos.Extensions.ObjectPool" Version="0.94.1" />
     <PackageVersion Include="CodeOfChaos.Testing.TUnit" Version="0.17.0" />
     <PackageVersion Include="JetBrains.Annotations" Version="2026.2.0" />
-    <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.Extensions.Logging" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.Extensions.ObjectPool" Version="11.0.0" />
+    <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.Logging" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.ObjectPool" Version="11.0.1" />
     <PackageVersion Include="MudBlazor" Version="9.15.0" />
     <PackageVersion Include="NSubstitute" Version="6.2.0" />
     <PackageVersion Include="TUnit" Version="1.91.0" />
