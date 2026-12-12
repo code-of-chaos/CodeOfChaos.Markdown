@@ -8,6 +8,7 @@
         <PackageReference Include="CodeOfChaos.Extensions.AspNetCore" />
         <PackageReference Include="CodeOfChaos.Testing.TUnit" />
         <PackageReference Include="Microsoft.AspNetCore.Components.Web" />
+        <PackageReference Include="Microsoft.Extensions.Logging" />
         <PackageReference Include="NSubstitute" />
         <PackageReference Include="CodeOfChaos.Extensions.DependencyInjection.Generators">
             <PrivateAssets>all</PrivateAssets>
