@@ -32,9 +32,6 @@
     private TestDataEditorFileSelector? _fileSelectorComponent;
 
     private async Task HandleTestSelected((string fileName, string testId) selection) {
-        // Trigger the editor to update and fetch the selected test
-        StateHasChanged();
-
         // Automatically fetch the test data
         if (_editorDataComponent != null) {
             await _editorDataComponent.LoadTestData(selection.fileName, selection.testId);
